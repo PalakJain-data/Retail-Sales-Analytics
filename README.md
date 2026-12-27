@@ -10,8 +10,9 @@ Analyzed the Sample Superstore retail dataset (2014–2017) to identify revenue 
 - Which areas may need pricing, discount, or product-mix review?
 
 ## Tools & Skills
-- **MySQL:** GROUP BY, CASE WHEN, date conversion, subqueries, RANK() window functions, and data-integrity checks.
-- **Microsoft Excel:** data review, PivotTables, PivotCharts, KPI cards, and an executive dashboard.
+
+- **MySQL:** Data analysis using SELECT, aggregate functions, GROUP BY, CASE WHEN, date conversion, RANK() window functions, HAVING, ORDER BY, and LIMIT.
+- **Microsoft Excel:** Data review, PivotTables, PivotCharts, KPI cards, business insights, and executive dashboard creation.
 
 ## Excel Dashboard KPIs — Complete Dataset (9,994 Records)
 
